@@ -1,0 +1,35 @@
+// Zed keymap
+//
+// For information on binding keys, see the Zed
+// documentation: https://zed.dev/docs/key-bindings
+[
+  {
+    "context": "Editor && vim_mode == insert",
+    "bindings": {
+      "j j": "vim::NormalBefore",
+    },
+  },
+  // Close pickers (file finder, grep, command palette, ...) with ctrl-c
+  {
+    "context": "Picker > Editor",
+    "bindings": {
+      "ctrl-c": "menu::Cancel",
+      "ctrl-shift-c": "editor::Copy",
+    },
+  },
+  // Telescope-like pickers, leader is space
+  {
+    "context": "(VimControl && vim_mode == normal && !menu) || EmptyPane || SharedScreen",
+    "bindings": {
+      "space f f": "file_finder::Toggle", // find files
+      "space f g": "text_finder::Toggle", // live grep
+      "space f b": "tab_switcher::ToggleAll", // open buffers
+      "space f r": "projects::OpenRecent", // recent projects
+      "space f s": "outline::Toggle", // symbols in file
+      "space f S": "project_symbols::Toggle", // symbols in project
+      "space f d": "diagnostics::Deploy", // diagnostics
+      "space f c": "command_palette::Toggle", // commands
+      "space /": "buffer_search::Deploy", // search in current file
+    },
+  },
+]
