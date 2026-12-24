@@ -3,7 +3,7 @@ return {
 	opts = {
 		options = {
 			icons_enabled = true,
-			theme = "rose-pine",
+			theme = "rose-pine-moon",
 		},
 	},
 }
