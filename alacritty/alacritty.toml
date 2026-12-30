@@ -15,23 +15,22 @@ startup_mode = "Windowed"
 history = 10000
 
 [font]
-# Iosevka is narrow, so it needs a slightly larger size than JetBrains Mono
-size = 13
+size = 12
 
 [font.normal]
-family = "Iosevka Term"
+family = "JetBrains Mono"
 style = "Regular"
 
 [font.bold]
-family = "Iosevka Term"
+family = "JetBrains Mono"
 style = "Bold"
 
 [font.italic]
-family = "Iosevka Term"
+family = "JetBrains Mono"
 style = "Italic"
 
 [font.bold_italic]
-family = "Iosevka Term"
+family = "JetBrains Mono"
 style = "Bold Italic"
 
 [cursor]
@@ -40,38 +39,38 @@ blink_interval = 500
 thickness = 0.15
 
 [colors]
-# everforest (dark, medium)
+# Nordic (default variant, matching nordic.nvim)
 [colors.primary]
-background = "#2d353b"
-foreground = "#d3c6aa"
+background = "#242933"
+foreground = "#C0C8D8"
 
 [colors.cursor]
-text = "#2d353b"
-cursor = "#d3c6aa"
+text = "#242933"
+cursor = "#C0C8D8"
 
 [colors.selection]
 text = "CellForeground"
-background = "#475258"
+background = "#3B4252"
 
 [colors.normal]
-black =   "#475258"
-red =     "#e67e80"
-green =   "#a7c080"
-yellow =  "#dbbc7f"
-blue =    "#7fbbb3"
-magenta = "#d699b6"
-cyan =    "#83c092"
-white =   "#d3c6aa"
+black =   "#3B4252"
+red =     "#BF616A"
+green =   "#A3BE8C"
+yellow =  "#EBCB8B"
+blue =    "#81A1C1"
+magenta = "#B48EAD"
+cyan =    "#88C0D0"
+white =   "#D8DEE9"
 
 [colors.bright]
-black =   "#7a8478"
-red =     "#e67e80"
-green =   "#a7c080"
-yellow =  "#dbbc7f"
-blue =    "#7fbbb3"
-magenta = "#d699b6"
-cyan =    "#83c092"
-white =   "#d3c6aa"
+black =   "#4C566A"
+red =     "#C5727A"
+green =   "#B1C89D"
+yellow =  "#EFD49F"
+blue =    "#88C0D0"
+magenta = "#BE9DB8"
+cyan =    "#9FC6C5"
+white =   "#ECEFF4"
 
 [terminal.shell]
 program = "/usr/bin/fish"
